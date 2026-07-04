@@ -1,0 +1,16 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.db
+.venv/
+.env
+.env.*
+.pytest_cache/
+.idea/
+edge-cdp-profile/
+outputs/
+work/
+*.png
+*.log
+*.tsbuildinfo
